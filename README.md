@@ -24,6 +24,8 @@ All data used in this prototype are synthetic.
 
 ![AudienceIQ Architecture](images/architecture.png)
 
+The architecture separates numerical calculations from language-model reasoning. Python performs the analytical calculations, while Claude retrieves relevant information and communicates recommendations.
+
 ### Market Intelligence and Budget Allocation
 
 ![Market Rankings and Budget Allocation](images/market-allocation.png)
@@ -64,29 +66,6 @@ AudienceIQ explores how AI and data analytics can help answer three strategic qu
 | Tool-Call Audit Log | Inspect the tools invoked by the AI assistant and their arguments. |
 | Prompt Engineering | Compare three system prompt designs with progressively stronger guardrails. |
 | Human Oversight | Generate recommendations without executing marketing spend. |
-
-## System Architecture
-
-```mermaid
-flowchart TD
-    A[Marketing Manager] --> B[Streamlit Dashboard]
-    B --> C[Deterministic Analytics Engine]
-    B --> D[Claude AI Agent]
-    D --> E[Tool Calling Interface]
-    E --> F[Market Metrics]
-    E --> G[Fan Comments]
-    E --> H[Budget Allocation]
-    F --> I[(SQLite Database)]
-    G --> I
-    H --> C
-    C --> I
-    C --> J[Market Rankings and Budget Proposals]
-    E --> K[Grounded AI Recommendations]
-    J --> L[Human Review]
-    K --> L
-```
-
-The architecture separates numerical calculations from language-model reasoning. Python performs the analytical calculations, while Claude retrieves relevant information and communicates recommendations.
 
 ## Analytical Methodology
 
