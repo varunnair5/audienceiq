@@ -14,6 +14,34 @@ The platform integrates deterministic analytical models with Claude's tool-calli
 
 All data used in this prototype are synthetic.
 
+## Project Presentation
+
+[View the Full AudienceIQ Presentation (PDF)](docs/AudienceIQ_Presentation.pdf)
+
+## Project Highlights
+
+### AI System Architecture
+
+![AudienceIQ Architecture](images/architecture.png)
+
+### Market Intelligence and Budget Allocation
+
+![Market Rankings and Budget Allocation](images/market-allocation.png)
+
+Illustrative $100,000 campaign scenario with a 25% maximum allocation per city. The Python allocation engine enforces the concentration constraint.
+
+### Prompt Engineering Evaluation
+
+![Prompt Engineering Results](images/prompt-evaluation.png)
+
+A comparative experiment across three system prompt designs demonstrated improvements in response structure, transparency, and business usefulness while keeping the underlying numerical calculations consistent.
+
+### Illustrative Business Case
+
+![Business Case](images/business-case.png)
+
+A hypothetical implementation scenario estimates $60,000 in first-year costs and $90,000 in annual benefits, representing a potential 50% first-year ROI. These are illustrative planning assumptions, not measured financial outcomes.
+
 ## Business Problem
 
 Music marketing teams often face fragmented audience data, limited campaign budgets, and uncertainty about which geographic markets offer the greatest growth potential.
